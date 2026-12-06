@@ -244,44 +244,44 @@
       <line x1="20" y1="166" x2="420" y2="166" stroke="#262626" stroke-width="1" />
       
       <g transform="translate(32, 0)">
-        <rect x="0" y="84.91891891891892" width="24" height="81.08108108108108" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="77.91891891891892" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">300</text>
+        <rect x="0" y="80.04011461318052" width="24" height="85.95988538681948" rx="3" fill="url(#barGrad)" />
+        <text x="12" y="73.04011461318052" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">300</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Mon</text>
       </g>
     
       <g transform="translate(88, 0)">
-        <rect x="0" y="106" width="24" height="60" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="99" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">222</text>
+        <rect x="0" y="102.38968481375359" width="24" height="63.61031518624641" rx="3" fill="url(#barGrad)" />
+        <text x="12" y="95.38968481375359" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">222</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Tue</text>
       </g>
     
       <g transform="translate(144, 0)">
-        <rect x="0" y="111.13513513513514" width="24" height="54.864864864864856" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="104.13513513513514" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">203</text>
+        <rect x="0" y="107.83381088825215" width="24" height="58.16618911174785" rx="3" fill="url(#barGrad)" />
+        <text x="12" y="100.83381088825215" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">203</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Wed</text>
       </g>
     
       <g transform="translate(200, 0)">
-        <rect x="0" y="100.05405405405405" width="24" height="65.94594594594595" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="93.05405405405405" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">244</text>
+        <rect x="0" y="96.08595988538681" width="24" height="69.91404011461319" rx="3" fill="url(#barGrad)" />
+        <text x="12" y="89.08595988538681" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">244</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Thu</text>
       </g>
     
       <g transform="translate(256, 0)">
-        <rect x="0" y="96" width="24" height="70" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="89" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">259</text>
+        <rect x="0" y="91.78796561604585" width="24" height="74.21203438395415" rx="3" fill="url(#barGrad)" />
+        <text x="12" y="84.78796561604585" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">259</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Fri</text>
       </g>
     
       <g transform="translate(312, 0)">
-        <rect x="0" y="95.72972972972973" width="24" height="70.27027027027027" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="88.72972972972973" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">260</text>
+        <rect x="0" y="91.50143266475645" width="24" height="74.49856733524355" rx="3" fill="url(#barGrad)" />
+        <text x="12" y="84.50143266475645" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">260</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Sat</text>
       </g>
     
       <g transform="translate(368, 0)">
         <rect x="0" y="66" width="24" height="100" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="59" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">370</text>
+        <text x="12" y="59" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">349</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Sun</text>
       </g>
     
