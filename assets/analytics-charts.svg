@@ -262,8 +262,8 @@
       </g>
     
       <g transform="translate(200, 0)">
-        <rect x="0" y="96.08595988538681" width="24" height="69.91404011461319" rx="3" fill="url(#barGrad)" />
-        <text x="12" y="89.08595988538681" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">244</text>
+        <rect x="0" y="98.9512893982808" width="24" height="67.0487106017192" rx="3" fill="url(#barGrad)" />
+        <text x="12" y="91.9512893982808" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="700" class="sans">234</text>
         <text x="12" y="184" text-anchor="middle" fill="#CCCCCC" font-size="11" font-weight="600" class="sans">Thu</text>
       </g>
     
